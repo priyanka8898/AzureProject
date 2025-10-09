@@ -8,6 +8,13 @@ namespace AzureProject.Controllers
         {
             return View();
         }
-
+         public IActionResult Display()
+        {
+            return View();
+        }
+        public IActionResult Show()
+        {
+            return View();
+        }
     }
 }
